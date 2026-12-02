@@ -73,7 +73,7 @@ export default async function PropertyPage({ params }: PageProps<"/logements/[sl
 
       <BackLink href="/#logements">Retour aux annonces</BackLink>
 
-      <div className="mt-4 grid items-start gap-4 md:mt-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <div className="mt-4 grid grid-cols-1 items-start gap-4 md:mt-8 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="flex flex-col gap-4">
           <Carousel pictures={pictures} title={property.title} />
           <PropertyInfo property={property} />

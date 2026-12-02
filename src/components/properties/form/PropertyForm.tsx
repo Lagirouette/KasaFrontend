@@ -188,7 +188,7 @@ export default function PropertyForm({ defaultHostName = "" }: { defaultHostName
         </div>
       )}
 
-      <div className="mt-6 grid items-start gap-4 md:grid-cols-2 md:gap-6">
+      <div className="mt-6 grid grid-cols-1 items-start gap-4 md:grid-cols-2 md:gap-6">
         <Card as="section" aria-label="Informations principales" className="flex flex-col gap-5 md:px-10 md:py-12">
           <TextField
             id="title"

@@ -49,7 +49,7 @@ export default function Carousel({ pictures, title }: Props) {
       aria-roledescription="carrousel"
       aria-label={`Photos de ${title}`}
       onKeyDown={onKeyDown}
-      className={hasMany ? "grid gap-2 md:grid-cols-2" : ""}
+      className={hasMany ? "grid grid-cols-1 gap-2 md:grid-cols-2" : ""}
     >
       <div
         data-testid="carousel-frame"

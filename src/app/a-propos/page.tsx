@@ -63,7 +63,7 @@ export default function AboutPage() {
 
       <section
         aria-labelledby="mission-title"
-        className="mt-8 grid items-center gap-6 md:mt-6 md:grid-cols-2 md:gap-x-6 md:gap-y-4"
+        className="mt-8 grid grid-cols-1 items-center gap-6 md:mt-6 md:grid-cols-2 md:gap-x-6 md:gap-y-4"
       >
         <div className="md:col-start-1 md:row-start-1 md:self-end">
           <h2 id="mission-title" className="text-primary text-sm font-bold">
